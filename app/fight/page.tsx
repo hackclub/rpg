@@ -1,7 +1,6 @@
 'use client'
 import GeneralLayout from "../layouts/general";
 import StatPill from "@/components/common/StatPill";
-import BattleButton from "../../components/Battle";
 import useSWR from "swr";
 import { multiFetcher } from "@/lib/fetch";
 import { Boss } from "@/types";
@@ -54,7 +53,9 @@ export default function Fight(){
                         </div>
 
                         { boss.health > 0 || (currentlyBattling && bossInLatestSession == boss.name)
-                            ? <BattleButton/> 
+                            ? <div className = "mx-auto flex items-center flex-col text-sm">
+                                    <Button disabled>RPG HAS ENDED</Button>
+                              </div>
                             : <div className = "mx-auto flex items-center flex-col text-sm">
                                     <Button disabled>DEFEATED!</Button>
                               </div>

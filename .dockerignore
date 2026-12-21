@@ -1,0 +1,8 @@
+.env*
+!.env.example
+.git
+.next
+node_modules
+lib/generated
+.DS_Store
+*.md

@@ -7,7 +7,7 @@ import useSWR from "swr"
 import { multiFetcher } from "@/lib/fetch"
 import { determineDamage, determineTreasure, determineExperience, determineTimeSpentPaused } from "@/lib/stats";
 import Items from "./ItemInventory"
-import { Battle } from "@prisma/client"
+import type { Battle } from "@/lib/generated/prisma/browser"
 import { useSession } from "next-auth/react"
 import Form from 'next/form';
 import { FormEvent } from "react"

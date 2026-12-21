@@ -5,7 +5,7 @@ import { Combobox, ComboboxInput, ComboboxOptions, ComboboxOption } from "@headl
 import { useState, useEffect } from "react";
 import useSWR from "swr";
 import { multiFetcher } from "@/lib/fetch";
-import { User, Project, Scrap, Battle} from "@prisma/client";
+import type { User, Project, Scrap, Battle} from "@/lib/generated/prisma/browser";
 import GeneralLayout from "../layouts/general";
 import Button from "@/components/common/Button";
 import { useSWRConfig } from "swr";
@@ -54,12 +54,12 @@ export default function AdminPanel(){
             if (email) {
                 const user = (data[0] as any)["message"].find((user: RelationsUser) => user.email === email)
                 if (user) {
-                    setSelectedUser(user)
+                    if (user) setSelectedUser(user)
                 }
             } else if (slackId) {
                 const user = (data[0] as any)["message"].find((user: RelationsUser) => user.providerAccountId === slackId)
                 if (user) {
-                    setSelectedUser(user)
+                    if (user) setSelectedUser(user)
                 }
             }
         }
@@ -99,8 +99,8 @@ export default function AdminPanel(){
                         })    
             }
             
-            const handleSelect = (user: RelationsUser) => {
-                setSelectedUser(user)
+            const handleSelect = (user: RelationsUser | null) => {
+                if (user) setSelectedUser(user)
             }
 
         async function updateScrap(e: FormEvent<HTMLFormElement>, battleId: number, scrapId: number, projectId: number, userId: string){

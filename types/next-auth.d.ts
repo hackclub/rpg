@@ -12,7 +12,7 @@ declare module "next-auth" {
     } & DefaultSession["user"];
   }
 
-  export interface User extends DefaultUser() {
+  export interface User extends DefaultUser {
     providerAccountId: string
   }
 }

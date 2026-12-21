@@ -1,7 +1,7 @@
 'use client'
 import { impersonate } from "@/lib/impersonate";
 import { useSession } from "next-auth/react";
-import { User } from "@prisma/client";
+import type { User } from "@/lib/generated/prisma/browser";
 export default function Impersonate({user}: {user: User}){
     const session = useSession()
     return (

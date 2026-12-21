@@ -1,0 +1,26 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": [
+    "typescript",
+    "react",
+    "nextjs"
+  ],
+  "categories": {
+    "correctness": "error"
+  },
+  "ignorePatterns": [
+    ".next/**",
+    "lib/generated/**",
+    "next-env.d.ts"
+  ],
+  "rules": {
+    "nextjs/no-img-element": "off",
+    "typescript/no-unused-expressions": "off",
+    "no-unused-vars": "off",
+    "react/set-state-in-effect": "off",
+    "react/purity": "off",
+    "react/immutability": "off",
+    "typescript/no-non-null-asserted-optional-chain": "off",
+    "no-useless-escape": "off"
+  }
+}

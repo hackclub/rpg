@@ -2,7 +2,7 @@
 import Modal from "./common/Modal";
 import LargePill from "./common/LargePill";
 import StatPill from "@/components/common/StatPill";
-import { Battle } from "@prisma/client";
+import type { Battle } from "@/lib/generated/prisma/browser";
 import useSWR from "swr";
 import { multiFetcher } from "@/lib/fetch";
 import { useSession } from "next-auth/react";

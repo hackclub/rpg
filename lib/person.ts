@@ -1,4 +1,4 @@
-import { User } from "@prisma/client"
+import type { User } from "@/lib/generated/prisma/browser"
 import prisma from "./prisma"
 import { auth } from "@/auth"
 import { NextResponse } from "next/server"

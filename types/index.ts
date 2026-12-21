@@ -1,4 +1,4 @@
-import { User } from "@prisma/client"
+import type { User } from "@/lib/generated/prisma/browser"
 export type Item = {
     id?: number,
     user?: string,

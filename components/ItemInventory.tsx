@@ -1,6 +1,6 @@
 'use client'
 import { Tooltip } from 'react-tooltip'
-import { Item } from '@prisma/client';
+import type { Item } from "@/lib/generated/prisma/browser";
 import useSWR from 'swr';
 import Button from '@/components/common/Button';
 import { fetcher, multiFetcher } from '@/lib/fetch';

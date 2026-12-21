@@ -8,7 +8,6 @@ export const config: any = {
   theme: {
     logo: "",
   },
-  debug: true,
   adapter: PrismaAdapter(prisma),
   providers: [
     SlackProvider({
