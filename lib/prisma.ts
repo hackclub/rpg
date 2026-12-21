@@ -6,28 +6,28 @@ export const inventoryData: Item[] = [
     {
         name: "Wooden sword",
         desc: "A trusty weapon.",
-        image: "https://hc-cdn.hel1.your-objectstorage.com/s/v3/9db948ec8bb9adb03d0eacef807cb1e2ffa5fb55_swordt2.png",
+        image: "/assets/sword.png",
         rarity: 1,
         multiplier: 1.0 
     },
     {
         name: "Bow and arrow",
         desc: "May your aim be as true as your heart is pure.",
-        image: "https://hc-cdn.hel1.your-objectstorage.com/s/v3/e46f23eadc42a58f72dea9c9f77fc2b760bd558b_bowt2.png",
+        image: "/assets/bow.png",
         rarity: 1,
         multiplier: 1.1
     },
     {
         name: "Pure nail",
         desc: "Fit for a bug.",
-        image: "https://hc-cdn.hel1.your-objectstorage.com/s/v3/4b0cf9759bb53dac61b28a06d6ecfe728117b010_image.png",
+        image: "/assets/pure_nail.png",
         rarity: 3,
         multiplier: 1.3
     },
     {
         name: "Rocket Propelled Grenade",
         desc: "What else would RPG stand for?",
-        image: "https://hc-cdn.hel1.your-objectstorage.com/s/v3/573e0a0c3c05cbfc8e6030d585957a2768ee769d_wandt2.png",
+        image: "/assets/wand.png",
         rarity: 3,
         multiplier: 1.4
     },
@@ -36,7 +36,7 @@ export const inventoryData: Item[] = [
 export const bossData = [
     {
         name: "The Red Dragon",
-        image: "https://hc-cdn.hel1.your-objectstorage.com/s/v3/9a64303ec0434cc31c9a85f38053d70d52fe05a6_boss1.png",
+        image: "/assets/boss1.png",
         desc: "A hoarder of treasure, ready to defend its stash from those who dare challenge it.",
         strength: "Web development",
         weakness: "Game development",

@@ -40,7 +40,7 @@ export default async function Leaderboard(){
                     <span className = "flex flex-row gap-2 text-sm sm:text-base"><img alt={`${user.nickname}'s profile picture`} className = "align-middle size-5 inline rounded-full" src = {user.image!}/>{user.nickname} (LVL {determineLevel(user.experience)})                 
                         <Impersonate user={user}/> 
                     </span> 
-                    <span className = "ml-auto text-sm sm:text-base">{user.treasure} <img className = "inline sm:hidden align-middle size-4 sm:size-10" alt = "Treasure" src="https://hc-cdn.hel1.your-objectstorage.com/s/v3/7eafdce94e9f2440f6d4c7382165984d0eb9c53a_coin.png"/> <span className = "hidden sm:inline">treasure</span></span>
+                    <span className = "ml-auto text-sm sm:text-base">{user.treasure} <img className = "inline sm:hidden align-middle size-4 sm:size-10" alt = "Treasure" src="/assets/coin.png"/> <span className = "hidden sm:inline">treasure</span></span>
                     </div>
                 </LargePill> 
             )}
