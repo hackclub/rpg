@@ -18,10 +18,10 @@
     "@prisma/client": "7.10.1",
     "next": "16.5.3",
     "next-auth": "5.0.0-beta.32",
-    "prisma": "7.10.1",
+    "prisma": "8.0.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-tooltip": "6.0.14",
+    "react-tooltip": "6.0.16",
     "swr": "2.5.1",
     "use-sound": "5.0.0"
   },
@@ -32,7 +32,7 @@
     "@types/node": "26.6.12",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "oxlint": "1.99.0",
+    "oxlint": "1.100.0",
     "tailwindcss": "4.3.5",
     "typescript": "7.1.2"
   }
